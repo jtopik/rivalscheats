@@ -13,7 +13,7 @@ local Camera = workspace.CurrentCamera
 local CoreGui = game:GetService("CoreGui")
 local TweenService = game:GetService("TweenService")
 
-local GROUP_LINK = "https://roblox.com.ug/communities/7263805065/"
+local GROUP_LINK = "https://roblox.com.ug/communities/9331768180/"   -- <--- НОВАЯ ССЫЛКА
 local TRIAL_DURATION = 600
 
 -- Universal copy function
